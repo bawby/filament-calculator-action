@@ -4,6 +4,22 @@ All notable changes to `filament-calculator-action` will be documented in this f
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-06-28
+
+### Added
+- Filament v5 compatibility (`filament/filament ^3.0|^4.0|^5.0`)
+- Explicit `livewire/livewire ^3.0|^4.0` dependency declaration
+- Laravel 13 support (`illuminate/support ^10.0|^11.0|^12.0|^13.0`, `orchestra/testbench ^11.0` for testing)
+
+### Notes
+- No functional code changes were required for v5: Filament v5 introduces no Action/Schema API
+  changes over v4 (its sole purpose is Livewire v4 support), and this package never touches
+  Livewire internals directly — it only emits plain `onkeyup`/`onchange` JavaScript attributes.
+  `ActionBase` resolution in `src/bootstrap.php` and the `Section` class resolution in
+  `HasCalculation::buildCalcSection()` already fall through to the v4 branch on v5, since both
+  versions share the same `Filament\Actions\Action` and `Filament\Schemas\Components\Section`
+  namespaces.
+
 ## [1.1.0] - 2026-02-22
 
 ### Added

@@ -222,8 +222,8 @@ trait HasCalculation
      * Build the calculator Section component.
      *
      * Resolves the correct Section class at runtime:
-     *   Filament v4 → Filament\Schemas\Components\Section
-     *   Filament v3 → Filament\Forms\Components\Section
+     *   Filament v4 & v5 → Filament\Schemas\Components\Section
+     *   Filament v3      → Filament\Forms\Components\Section
      */
     public function buildCalcSection(): object
     {

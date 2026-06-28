@@ -3,7 +3,7 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/osama-dev/filament-calculator-action.svg?style=flat-square)](https://packagist.org/packages/osama-dev/filament-calculator-action)
 [![License](https://img.shields.io/packagist/l/osama-dev/filament-calculator-action.svg?style=flat-square)](LICENSE.md)
 
-A plug-and-play real-time calculator action for **Filament v3 & v4** — instant client-side arithmetic with zero Livewire round-trips.
+A plug-and-play real-time calculator action for **Filament v3, v4 & v5** — instant client-side arithmetic with zero Livewire round-trips.
 
 Works in both **table row actions** (`CalculatorAction`) and **page header actions** (`CalculatorPageAction`).
 
@@ -27,13 +27,15 @@ composer require osama-dev/filament-calculator-action
 
 No extra configuration needed — the service provider is auto-discovered.
 
+> **Filament v5 / Livewire v4:** this package has no dependency on Livewire's internals (it generates plain `onkeyup`/`onchange` JS, with no Alpine `x-data` or Livewire component coupling), so it works unchanged whether your app runs on Livewire v3 (Filament v3/v4) or Livewire v4 (Filament v5). No package-specific upgrade steps are required beyond following Filament's own v5 upgrade guide.
+
 ---
 
 ## Two action classes
 
 | Class | Extends | Use in |
 |---|---|---|
-| `CalculatorAction` | `Filament\Tables\Actions\Action` (v3) / `Filament\Actions\Action` (v4) | Table row actions |
+| `CalculatorAction` | `Filament\Tables\Actions\Action` (v3) / `Filament\Actions\Action` (v4 & v5) | Table row actions |
 | `CalculatorPageAction` | `Filament\Actions\Action` | Page header actions (`getHeaderActions()`) |
 
 Both share the exact same API via the `HasCalculation` trait.
@@ -116,7 +118,7 @@ CalculatorAction::make('issue_receipt')
     ->modalSubmitActionLabel('Create Receipt')
 ```
 
-> **Note:** `->form([...])` (v3) or `->schema([...])` (v4) defines your custom fields. The calculator section is always appended **after** your form fields automatically. Both methods work in both versions.
+> **Note:** `->form([...])` (v3) or `->schema([...])` (v4 & v5) defines your custom fields. The calculator section is always appended **after** your form fields automatically. Both methods work across all three versions.
 
 ---
 

@@ -10,6 +10,7 @@ use OsamaDev\FilamentCalculatorAction\Concerns\HasCalculation;
  * ActionBase resolves to:
  *   Filament v3 → Filament\Tables\Actions\Action
  *   Filament v4 → Filament\Actions\Action
+ *   Filament v5 → Filament\Actions\Action (same namespace as v4)
  */
 class CalculatorAction extends ActionBase
 {

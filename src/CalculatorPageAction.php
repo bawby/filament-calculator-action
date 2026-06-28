@@ -8,7 +8,7 @@ use OsamaDev\FilamentCalculatorAction\Concerns\HasCalculation;
 /**
  * Page-header variant of CalculatorAction.
  *
- * Extends Filament\Actions\Action which exists in both v3 and v4,
+ * Extends Filament\Actions\Action which exists in v3, v4, and v5,
  * so no bootstrap alias is needed here.
  */
 class CalculatorPageAction extends Action

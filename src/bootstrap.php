@@ -5,6 +5,10 @@
  *
  * Filament v3: Filament\Tables\Actions\Action  (table-specific action with BelongsToTable etc.)
  * Filament v4: Filament\Actions\Action          (unified — no separate Tables\Actions\Action)
+ * Filament v5: Filament\Actions\Action          (same as v4 — v5 only changes the Livewire engine
+ *                                                 under the hood and introduces no Action/Schema
+ *                                                 API changes, so it falls through to the same
+ *                                                 branch as v4 below)
  */
 if (! class_exists('OsamaDev\FilamentCalculatorAction\ActionBase')) {
     if (class_exists(\Filament\Tables\Actions\Action::class)) {
